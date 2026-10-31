@@ -1,0 +1,1 @@
+The wiki explains; [the spec](https://github.com/iChintanSoni/compyla/blob/main/docs/markdown-spec.md) defines. Found something wrong here? [Open a docs issue](https://github.com/iChintanSoni/compyla/issues/new?template=7-docs.yml).
